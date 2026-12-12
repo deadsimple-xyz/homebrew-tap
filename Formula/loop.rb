@@ -49,10 +49,10 @@ end
 class Loop < Formula
   desc "GitHub-native product delivery with disposable Actions workers"
   homepage "https://github.com/deadsimple-xyz/loop"
-  url "https://github.com/deadsimple-xyz/loop/releases/download/loop-v0.3.80/loop-0.3.80.tar.gz",
+  url "https://github.com/deadsimple-xyz/loop/releases/download/loop-v0.3.81/loop-0.3.81.tar.gz",
       using: LoopReleaseDownloadStrategy
-  version "0.3.80"
-  sha256 "6bcf11d9ba99d179d4b2cb6382191ff5b9a3b06213db10dfc7603a4cb97b3056"
+  version "0.3.81"
+  sha256 "5ba043a72558ccb8e4602a499183f1b54e6a9dc2a81237a4f8162d8b01a1e94e"
 
   depends_on arch: :arm64
   depends_on :macos

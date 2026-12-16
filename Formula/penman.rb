@@ -46,10 +46,10 @@ class Penman < Formula
 
   desc "Books to three-level learner editions, report.md and EPUB files"
   homepage "https://github.com/deadsimple-xyz/penman"
-  url "https://github.com/deadsimple-xyz/penman/releases/download/penman-v0.3.8/penman-0.3.8.tar.gz",
+  url "https://github.com/deadsimple-xyz/penman/releases/download/penman-v0.3.9/penman-0.3.9.tar.gz",
       using: PenmanReleaseDownloadStrategy
-  version "0.3.8"
-  sha256 "b98a390042a7e4c188ef4619a42ecdb4ae8d3ffd6360f0792d8252a56947cad5"
+  version "0.3.9"
+  sha256 "a52904718a3f463f2c9a5f24aebcf248a1b4dde426ceebde9669efb069e2d563"
 
   depends_on "python@3.12"
   depends_on "rust" => :build # jiter and pydantic-core build from source

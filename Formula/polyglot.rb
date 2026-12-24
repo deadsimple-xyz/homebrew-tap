@@ -46,10 +46,10 @@ class Polyglot < Formula
   desc "Language-quality checker and native-quality writer for learner texts"
   homepage "https://github.com/deadsimple-xyz/polyglot"
   # version and sha256 are rendered by Loop's shared brew publisher from VERSION and the release asset
-  url "https://github.com/deadsimple-xyz/polyglot/releases/download/polyglot-v0.3.3/polyglot-0.3.3.tar.gz",
+  url "https://github.com/deadsimple-xyz/polyglot/releases/download/polyglot-v0.3.4/polyglot-0.3.4.tar.gz",
       using: PolyglotReleaseDownloadStrategy
-  version "0.3.3"
-  sha256 "7649ccc3b57d8f91f5cae70fb9ea06c1b8901e929bf559f80565daa3d0591ad3"
+  version "0.3.4"
+  sha256 "2a056cb5352a995990800893b2bc99971741c6a5728deabe55bfeb0299e89352"
   license :cannot_represent
 
   depends_on "uv" => :build
@@ -68,7 +68,7 @@ class Polyglot < Formula
 
   def caveats
     <<~EOS
-      API key: set ANTHROPIC_API_KEY, or put it in
+      API key: set APP_ANTHROPIC_API_KEY, or put it in
         ~/Library/Application Support/polyglot/.env
       Morph models (up to 9 GB) are not installed. Download them with:
         polyglot models

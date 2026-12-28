@@ -46,10 +46,10 @@ class Polyglot < Formula
   desc "Language-quality checker and native-quality writer for learner texts"
   homepage "https://github.com/deadsimple-xyz/polyglot"
   # version and sha256 are rendered by Loop's shared brew publisher from VERSION and the release asset
-  url "https://github.com/deadsimple-xyz/polyglot/releases/download/polyglot-v0.3.4/polyglot-0.3.4.tar.gz",
+  url "https://github.com/deadsimple-xyz/polyglot/releases/download/polyglot-v0.3.5/polyglot-0.3.5.tar.gz",
       using: PolyglotReleaseDownloadStrategy
-  version "0.3.4"
-  sha256 "2a056cb5352a995990800893b2bc99971741c6a5728deabe55bfeb0299e89352"
+  version "0.3.5"
+  sha256 "680ae5f0dc1c1dd936d99cc7a40a9ec25744959c163d028433e86a64e3507214"
   license :cannot_represent
 
   depends_on "uv" => :build
@@ -80,6 +80,7 @@ class Polyglot < Formula
 
   test do
     assert_match "usage", shell_output("#{bin}/polyglot --help").downcase
+    assert_equal version.to_s, shell_output("#{bin}/polyglot --version").strip
     (testpath/"sample.md").write("Это простой текст.\n")
     system bin/"polyglot", "check", "sample.md", "--lang", "ru", "--out", "out"
     assert_path_exists testpath/"out/report.md"

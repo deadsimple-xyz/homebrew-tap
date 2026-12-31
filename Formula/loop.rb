@@ -49,10 +49,10 @@ end
 class Loop < Formula
   desc "GitHub-native product delivery with disposable Actions workers"
   homepage "https://github.com/deadsimple-xyz/loop"
-  url "https://github.com/deadsimple-xyz/loop/releases/download/loop-v0.3.144/loop-0.3.144.tar.gz",
+  url "https://github.com/deadsimple-xyz/loop/releases/download/loop-v0.3.145/loop-0.3.145.tar.gz",
       using: LoopReleaseDownloadStrategy
-  version "0.3.144"
-  sha256 "180f985c0671afedc3bb12c4bdc4f46bd138bc39ed630ff893631d288a0ddc3b"
+  version "0.3.145"
+  sha256 "fe297f75e458498eacb55e6907239c63a8578babb760b5f655dd654d8b5c5a11"
 
   depends_on arch: :arm64
   depends_on :macos
@@ -64,8 +64,8 @@ class Loop < Formula
   depends_on "gh"
 
   resource "tart" do
-    url "https://github.com/openai/tart/releases/download/2.41.1/tart.tar.gz"
-    sha256 "e680a734febccfce7d4e910c1f7f13fc3b00f19a181c945e2d746de3214c32c2"
+    url "https://github.com/openai/tart/releases/download/2.43.0/tart.tar.gz"
+    sha256 "5816bc7d7c292bea1255a0f6a394d3765b07fe776ed899cf8e8de4459a2c1411"
   end
 
   def install
@@ -92,6 +92,6 @@ class Loop < Formula
   test do
     assert_match version.to_s, shell_output("#{bin}/loop version")
     assert_match "loop worker join", shell_output("#{bin}/loop worker join --help 2>&1", 2)
-    assert_match "2.41.1", shell_output("#{opt_libexec}/loop-tart/bin/tart --version")
+    assert_match "2.43.0", shell_output("#{opt_libexec}/loop-tart/bin/tart --version")
   end
 end
